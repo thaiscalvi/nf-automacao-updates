@@ -1,0 +1,8 @@
+version: 1.0.4
+files:
+  - url: https://github.com/thaiscalvi/nf-automacao-updates/releases/download/cliente-v1.0.4/NF-Automacao-Setup-1.0.4.exe
+    sha512: QeZe8eOcgWw3W4TxDTh8lQ57q/ZSiFA7WSk4rgJU99xSujAd5FzVops8LnvQXYnrbxo987Yl4d6VKSWw5hMFnQ==
+    size: 232797553
+path: https://github.com/thaiscalvi/nf-automacao-updates/releases/download/cliente-v1.0.4/NF-Automacao-Setup-1.0.4.exe
+sha512: QeZe8eOcgWw3W4TxDTh8lQ57q/ZSiFA7WSk4rgJU99xSujAd5FzVops8LnvQXYnrbxo987Yl4d6VKSWw5hMFnQ==
+releaseDate: '2026-12-09T15:07:49.116Z'
