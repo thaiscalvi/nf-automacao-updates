@@ -1,8 +1,8 @@
-version: 0.1.2
+version: 0.1.3
 files:
-  - url: https://github.com/thaiscalvi/nf-automacao-updates/releases/download/escalavel-v0.1.2/NF-Automacao-Escalavel-Setup-0.1.2.exe
-    sha512: QCYW/a48TnNgNODE2cpxM8wXhroHaL5qh1IovZQUDxhA/4+e7Y/Vr2+xQvFnHSAi7/vCNor2ZMpG/AKWQR0T9Q==
-    size: 232797410
-path: https://github.com/thaiscalvi/nf-automacao-updates/releases/download/escalavel-v0.1.2/NF-Automacao-Escalavel-Setup-0.1.2.exe
-sha512: QCYW/a48TnNgNODE2cpxM8wXhroHaL5qh1IovZQUDxhA/4+e7Y/Vr2+xQvFnHSAi7/vCNor2ZMpG/AKWQR0T9Q==
-releaseDate: '2026-12-11T15:29:45.632Z'
+  - url: https://github.com/thaiscalvi/nf-automacao-updates/releases/download/escalavel-v0.1.3/NF-Automacao-Escalavel-Setup-0.1.3.exe
+    sha512: t9M2UOQwnczN5Be/D7JHTJQXQ6bAlLMM1m5mx11Lvc6Kkoszm6uRVFCJ2o6mLK5gCEzr9HfTrrbDJaHO7OJzpg==
+    size: 262718361
+path: https://github.com/thaiscalvi/nf-automacao-updates/releases/download/escalavel-v0.1.3/NF-Automacao-Escalavel-Setup-0.1.3.exe
+sha512: t9M2UOQwnczN5Be/D7JHTJQXQ6bAlLMM1m5mx11Lvc6Kkoszm6uRVFCJ2o6mLK5gCEzr9HfTrrbDJaHO7OJzpg==
+releaseDate: '2026-12-17T19:30:52.401Z'
